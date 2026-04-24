@@ -11,8 +11,8 @@ The **ESP32S3-CAM** is a high-performance, low-power development board based on 
 * **Powerful Processing:** Xtensa® 32-bit LX7 dual-core processor, up to 240MHz.
 * **AI Acceleration:** Built-in vector instructions to accelerate neural network computing and signal processing.
 * **Easy Programming:** Onboard USB-to-Serial (Native USB) via Type-C interface—no external downloader required.
-* **Rich Storage:** Large 8MB PSRAM and 16MB Flash for complex image processing tasks.
-* **Expandability:** Supports TF card (up to 4G) and features multiple GPIOs for sensors.
+* **Rich Storage:** Large 8MB PSRAM and 8MB Flash for complex image processing tasks.
+* **Expandability:** Supports TF card (up to 16GMB) and features multiple GPIOs for sensors.
 * **Seamlessly Compatibility:** Fully compatible with existing ESP32-S3-CAM models, providing access to a wealth of online tutorials and community resources.
 * **Applications:** Home smart devices & video doorbells; Industrial wireless monitoring; QR code recognition & Face detection; DIY educational robot vision, and more.
 * **Download:** Programming can be done directly via the USB-C port without requiring an external download module. Its usage is fully compatible with commercially available ESP32S3-CAM models.
@@ -26,7 +26,7 @@ The **ESP32S3-CAM** is a high-performance, low-power development board based on 
 | **Microcontroller**     | ESP32-S3R8 (Dual-core, 240MHz)                                               |
 | **Wireless**            | 2.4GHz Wi-Fi & Bluetooth 5 (LE)                                              |
 | **SRAM/PSRAM**          | 512KB SRAM / 8MB Octal PSRAM                                                 |
-| **Flash**               | 16MB                                                                         |
+| **Flash**               | 8MB                                              |
 | **Support Camera**      | OV3660/0V2640                                                                |
 | **Interface**           | Type-C USB, TF Card Slot, PH2.0 Battery JST                                  |
 | **Onboard Peripherals** | Reset/Boot Buttons, Double LED Flashlight, Power Indicator, Charging Circuit |
