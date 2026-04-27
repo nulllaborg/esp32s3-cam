@@ -26,11 +26,12 @@ The **ESP32S3-CAM** is a high-performance, low-power development board based on 
 | **Microcontroller**     | ESP32-S3R8 (Dual-core, 240MHz)                                               |
 | **Wireless**            | 2.4GHz Wi-Fi & Bluetooth 5 (LE)                                              |
 | **SRAM/PSRAM**          | 512KB SRAM / 8MB Octal PSRAM                                                 |
-| **Flash**               | 8MB                                              |
+| **Flash**               | 8MB                                                                          |
 | **Support Camera**      | OV3660/0V2640                                                                |
 | **Interface**           | Type-C USB, TF Card Slot, PH2.0 Battery JST                                  |
 | **Onboard Peripherals** | Reset/Boot Buttons, Double LED Flashlight, Power Indicator, Charging Circuit |
 | **Digital I/O**         | GPIO, SPI, I2C, UART, ADC, PWM                                               |
+| **Flash light pin**     | GPIO3                                                                        |
 
 ### Pin Definition
 
